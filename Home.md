@@ -1,6 +1,8 @@
 Welcome to the linux_cmd wiki!
 Đọc nhiệt độ của  RasPI:
 B1: Tạo file bash tên temp
+
+
 `#!/bin/bash
 cpuTemp0=$(cat /sys/class/thermal/thermal_zone0/temp)
 cpuTemp1=$(($cpuTemp0/1000))
