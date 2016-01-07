@@ -3,7 +3,7 @@ Welcome to the linux_cmd wiki!
 B1: Tạo file bash tên temp
 
 
-`#!/bin/bash
+#!/bin/bash
 cpuTemp0=$(cat /sys/class/thermal/thermal_zone0/temp)
 cpuTemp1=$(($cpuTemp0/1000))
 cpuTemp2=$(($cpuTemp0/100))
@@ -14,7 +14,7 @@ gpuTemp0=${gpuTemp0//\'/º}
 gpuTemp0=${gpuTemp0//temp=/}
 
 echo CPU Temp: $cpuTemp1"."$cpuTempM"ºC"
-echo GPU Temp: $gpuTemp0`
+echo GPU Temp: $gpuTemp0
 
 
 B2: 
