@@ -20,6 +20,3 @@ echo GPU Temp: $gpuTemp0'
 B2: 
 Thực thi
 `pi@YuuberryPi ~ $ ./temp      
-CPU Temp: 56.2ºC
-GPU Temp: 56.2ºC
-pi@YuuberryPi ~ $`
